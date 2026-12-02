@@ -1,6 +1,6 @@
 # Hi, I'm Winifred 👋
 
-**Aspiring Data Analyst** · MS Data Analytics student at the University of Maryland Global Campus (UMGC)
+**Data Analyst** · MS Data Analytics student at the University of Maryland Global Campus (UMGC)
 
 I turn raw data into clear, decision-ready stories, and I like to check that a finding really holds up before I present it, for example by re-running dashboard results independently in Python and testing them with regression.
 
